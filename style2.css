@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: antiquewhite;
+}
+
+#sudoku-board {
+    display: grid;
+    grid-template-columns: repeat(16, auto);
+    justify-content: center;
+    border: 1px solid black;
+}
+
+.row {
+    display: grid;
+    grid-column: 3;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: auto auto auto;
+    border: 1px solid black;
+}
+
+.cell {
+    padding: 0;
+    width: 40px;
+    height: 40px;
+    border: 1px solid black;
+    text-align: center;
+    font-size: 24px;
+    background-color: wheat;
+}
+
+.cell:focus {
+    background-color: lightyellow;
+    outline: none;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.btn {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    background-color: chocolate;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background-color: darkorange;
+}
+
+#loader {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    background: #f9f9f9;
+    padding: 10px 20px;
+    border: 2px solid #aaa;
+    border-radius: 5px;
+    z-index: 999;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+    margin-top: 20px;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    content: "";
+    position: absolute;
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    border-radius: 50%;
+    transition: 0.4s;
+}
+
+input:checked+.slider {
+    background-color: gray;
+}
+
+input:checked+.slider:before {
+    transform: translateX(26px);
+}
+
+body.dark-mode {
+    background-color: #2a2a2a;
+    color: #ffffff;
+}
+
+body.dark-mode h1 {
+    color: #ffffff;
+}
+
+body.dark-mode input.cell {
+    background-color: gray;
+    color: #ffffff;
+    border: 1px solid #444;
+}
+
+body.dark-mode input.cell:focus {
+    background-color: darkgray;
+}
+
+body.dark-mode #loader {
+    background-color: #2a2a2a;
+    color: #fff;
+    border-color: #555;
+}
+
+body.dark-mode .btn {
+    background-color: #444;
+    color: white;
+    border: 1px solid #666;
+}
+
+body.dark-mode .btn:hover {
+    background-color: #666;
+    color: white;
+    border: 1px solid #666;
+}
+
+.solved-cell {
+    background-color: #A9C6A9;
+    transition: background-color 0.3s ease;
+}
+
+body.dark-mode .solved-cell {
+    background-color: #2e7031 !important;
+}
+
+.cell:nth-child(4n+1) {
+    border-left: 3px solid black;
+}
+
+body.dark-mode .cell:nth-child(4n+1) {
+    border-left: 3px solid #ccc;
+}
+
+.cell:nth-child(16n) {
+    border-right: 3px solid black;
+}
+
+.cell:nth-child(n + 49):nth-child(-n + 64),
+.cell:nth-child(n + 113):nth-child(-n + 128),
+.cell:nth-child(n + 177):nth-child(-n + 192),
+.cell:nth-child(n + 241) {
+    border-bottom: 3px solid black;
+}
+
+.cell:nth-child(n):nth-child(-n + 16) {
+    border-top: 3px solid black;
+}
+
+body.dark-mode .cell:nth-child(16n) {
+    border-right: 3px solid #ccc;
+}
+
+body.dark-mode .cell:nth-child(n + 49):nth-child(-n + 64),
+body.dark-mode .cell:nth-child(n + 113):nth-child(-n + 128),
+body.dark-mode .cell:nth-child(n + 177):nth-child(-n + 192),
+body.dark-mode .cell:nth-child(n + 241) {
+    border-bottom: 3px solid #ccc;
+}
+
+body.dark-mode .cell:nth-child(n):nth-child(-n + 16) {
+    border-top: 3px solid #ccc;
+}
+
+.loader {
+    display: none;
+}

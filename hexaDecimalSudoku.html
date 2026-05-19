@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Solver</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <label class="switch">
+        <input placeholder="0" type="checkbox" id="themeToggle" />
+        <span class="slider round"></span>
+    </label>
+
+    <h1>Sudoku Solver</h1>
+
+    <div id="sudoku-board">
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+        <input placeholder="0" type="text" class="cell" maxlength="1" pattern="[0-9a-fA-F]" />
+    </div>
+
+    <div id="controls">
+        <button class="btn" id="solve-button">Solve Sudoku</button>
+        <button class="btn" id="clear-button">Clear Board</button>
+    </div>
+
+    <script src="script2.js"></script>
+    <div id="loader" class="loader">Solving...</div>
+</body>
+
+</html>

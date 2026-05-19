@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <label class="switch">
+        <input placeholder="0" type="checkbox" id="themeToggle" />
+        <span class="slider round"></span>
+    </label>
+    
+    <h1>Sudoku Solver</h1>
+    
+    <div id="sudoku-board">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+        <input placeholder="0" type="number" class="cell" maxlength="1" oninput="this.value=this.value.slice(0,1);">
+    </div>
+
+    <div id="controls">
+        <button class="btn" id="solve-button">Solve Sudoku</button>
+        <button class="btn" id="clear-button">Clear Board</button>
+    </div>
+    
+    <script src="script.js"></script>
+    <div id="loader" class="loader">Solving...</div>
+</body>
+</html>
